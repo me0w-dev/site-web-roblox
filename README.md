@@ -1,0 +1,15 @@
+# site-web-roblox
+mon site web pour mon jeux roblox 
+Dans se repo vous trouverez mon site web pour mon jeux roblox se projet n'est pas encore fini.
+
+Je vais vous montez les commande que j'ai utiliser pour créer se repo et add les fichiers et les modifier.
+
+commande {
+
+git init
+git remote set-url --add
+git add
+git commit -m
+git push
+
+}
