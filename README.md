@@ -12,4 +12,4 @@ Je vais vous montez les commande que j'ai utiliser pour créer se repo et add le
 |git commit -m| commit le projet|
 |git push     | envoie au repo github|
 
-<a><img alt="Matrix invite" width="200" src="https://media.tenor.com/3We1ZMsagz4AAAAe/lionmonkey.png"</a>
+<a><img alt="Matrix invite" width="200" src="https://media.tenor.com/3We1ZMsagz4AAAAe/lionmonkey.png"></a>
